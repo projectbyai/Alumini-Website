@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mpu Legacy – Celebrating alumni contributions.</title>
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+
+  <!-- Tailwind + Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS + Icons + Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+            secondary: '#0ea5e9',
+            accent: '#f97316',
+            dark: '#0f172a',
+            light: '#f8fafc'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-light text-dark">
+  
+  <!-- Navigation -->
+  <nav class="bg-white/90 backdrop-blur-md shadow-lg fixed w-full top-0 z-50" data-aos="fade-down">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center">
+          <div class="flex-shrink-0">
+            <a href="index.html" class="text-2xl font-bold text-primary">MPU Alumni Network</a>
+          </div>
+        </div>
+        
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-4">
+            <a href="index.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+            <a href="about.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">About Us</a>
+            <a href="events.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Programs & Events</a>
+            <a href="stories.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Alumni Stories</a>
+            <a href="career.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Career Opportunities</a>
+            <a href="portal.html" class="text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Alumni Portal</a>
+            <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">Join Network</button>
+          </div>
+        </div>
+        
+        <div class="md:hidden">
+          <button id="mobile-menu-button" class="text-gray-700 hover:text-primary focus:outline-none">
+            <i data-feather="menu"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <div id="mobile-menu" class="md:hidden hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+        <a href="index.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">About Us</a>
+        <a href="events.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Programs & Events</a>
+        <a href="stories.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Alumni Stories</a>
+        <a href="career.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Career Opportunities</a>
+        <a href="portal.html" class="text-gray-700 hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Alumni Portal</a>
+        <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors w-full mt-2">Join Network</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-bg pt-20 pb-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-dark mb-6" data-aos="fade-up">
+          Connect with <span class="text-primary">Alumni</span><br>
+          <span class="text-secondary">Grow Together</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Saarthi bridges the gap between current students and successful alumni, creating meaningful connections that drive career growth and personal development.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="400">
+          <button class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium">
+            Get Started
+          </button>
+          <button class="border-2 border-primary text-primary px-8 py-3 rounded-lg hover:bg-primary hover:text-white transition-colors text-lg font-medium">
+            Learn More
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="stats-card text-center p-6 rounded-xl text-white" data-aos="fade-up">
+          <div class="text-3xl font-bold mb-2">10K+</div>
+          <div class="text-sm opacity-90">Active Alumni</div>
+        </div>
+        <div class="stats-card text-center p-6 rounded-xl text-white" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-3xl font-bold mb-2">5K+</div>
+          <div class="text-sm opacity-90">Students Connected</div>
+        </div>
+        <div class="stats-card text-center p-6 rounded-xl text-white" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-3xl font-bold mb-2">500+</div>
+          <div class="text-sm opacity-90">Companies</div>
+        </div>
+        <div class="stats-card text-center p-6 rounded-xl text-white" data-aos="fade-up" data-aos-delay="300">
+          <div class="text-3xl font-bold mb-2">95%</div>
+          <div class="text-sm opacity-90">Success Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          About MPU Connect
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Learn more about our mission, team, and vision for connecting alumni worldwide.
+        </p>
+      </div>
+
+      <!-- Mission & Vision -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16" data-aos="fade-up">
+        <div class="bg-gray-50 p-8 rounded-xl">
+          <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="target" class="text-primary"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+          <p class="text-gray-600">To foster lifelong connections among alumni, creating a vibrant community that supports professional growth, personal development, and meaningful contributions to society.</p>
+        </div>
+        <div class="bg-gray-50 p-8 rounded-xl">
+          <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="eye" class="text-secondary"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Our Vision</h3>
+          <p class="text-gray-600">To be the premier global network of empowered alumni who drive innovation, leadership, and positive change in their communities and industries worldwide.</p>
+        </div>
+      </div>
+
+      <!-- Team Profiles -->
+      <div class="mb-16">
+        <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Meet Our Team</h3>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="text-center" data-aos="fade-up">
+            <div class="w-32 h-32 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-2xl font-bold">JD</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">John Doe</h4>
+            <p class="text-gray-600 mb-2">President</p>
+            <p class="text-sm text-gray-500">Leading alumni initiatives and strategic partnerships</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="w-32 h-32 bg-gradient-to-br from-secondary to-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-2xl font-bold">JS</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">Jane Smith</h4>
+            <p class="text-gray-600 mb-2">Vice President</p>
+            <p class="text-sm text-gray-500">Overseeing programs and community engagement</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="w-32 h-32 bg-gradient-to-br from-accent to-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-2xl font-bold">AJ</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">Alex Johnson</h4>
+            <p class="text-gray-600 mb-2">Secretary</p>
+            <p class="text-sm text-gray-500">Managing communications and member relations</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+            <div class="w-32 h-32 bg-gradient-to-br from-primary to-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-2xl font-bold">MR</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">Maria Rodriguez</h4>
+            <p class="text-gray-600 mb-2">Treasurer</p>
+            <p class="text-sm text-gray-500">Financial oversight and resource management</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <div class="mb-16">
+        <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Gallery</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="aspect-square bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center" data-aos="fade-up">
+            <i data-feather="image" class="text-4xl text-primary"></i>
+          </div>
+          <div class="aspect-square bg-gradient-to-br from-secondary/20 to-accent/20 rounded-lg flex items-center justify-center" data-aos="fade-up" data-aos-delay="100">
+            <i data-feather="camera" class="text-4xl text-secondary"></i>
+          </div>
+          <div class="aspect-square bg-gradient-to-br from-accent/20 to-primary/20 rounded-lg flex items-center justify-center" data-aos="fade-up" data-aos-delay="200">
+            <i data-feather="users" class="text-4xl text-accent"></i>
+          </div>
+          <div class="aspect-square bg-gradient-to-br from-primary/20 to-accent/20 rounded-lg flex items-center justify-center" data-aos="fade-up" data-aos-delay="300">
+            <i data-feather="award" class="text-4xl text-primary"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- News & Announcements -->
+      <div class="bg-gray-50 p-8 rounded-xl">
+        <h3 class="text-3xl font-bold text-center mb-8" data-aos="fade-up">Latest News & Announcements</h3>
+        <div id="news-list" class="space-y-6" data-aos="fade-up" data-aos-delay="200">
+          <!-- News items will be loaded dynamically via JavaScript -->
+          <div class="loading text-center text-gray-500">Loading latest news...</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Why Choose Saarthi?
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Discover the features that make Saarthi the perfect platform for alumni-student connections.
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300" data-aos="fade-up">
+          <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="users" class="text-primary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Smart Matching</h3>
+          <p class="text-gray-600">Our AI-powered algorithm connects you with alumni based on your interests, career goals, and academic background.</p>
+        </div>
+        
+        <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="message-circle" class="text-secondary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Direct Messaging</h3>
+          <p class="text-gray-600">Communicate directly with alumni through our secure messaging platform. Share experiences and get valuable advice.</p>
+        </div>
+        
+        <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="briefcase" class="text-accent"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Career Opportunities</h3>
+          <p class="text-gray-600">Access exclusive job postings, internship opportunities, and career guidance from industry professionals.</p>
+        </div>
+        
+        <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="calendar" class="text-primary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Events & Workshops</h3>
+          <p class="text-gray-600">Join virtual and in-person events, workshops, and networking sessions organized by our community.</p>
+        </div>
+        
+        <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+          <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="award" class="text-secondary"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Mentorship Programs</h3>
+          <p class="text-gray-600">Get paired with experienced alumni mentors who can guide you through your academic and professional journey.</p>
+        </div>
+        
+        <div class="feature-card bg-white p-8 rounded-xl shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="500">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
+            <i data-feather="globe" class="text-accent"></i>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Global Network</h3>
+          <p class="text-gray-600">Connect with alumni worldwide and expand your professional network across different industries and countries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs & Events Section -->
+  <section id="programs" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Programs & Events
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Join our exciting programs, events, and connect with fellow alumni worldwide.
+        </p>
+      </div>
+
+      <!-- Event Calendar -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+        <!-- Upcoming Events -->
+        <div data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-6 flex items-center">
+            <i data-feather="calendar" class="mr-3 text-primary"></i>
+            Upcoming Events
+          </h3>
+          <div id="upcoming-events" class="space-y-4">
+            <div class="loading text-center text-gray-500 py-8">Loading upcoming events...</div>
+          </div>
+        </div>
+
+        <!-- Past Events -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-2xl font-bold mb-6 flex items-center">
+            <i data-feather="clock" class="mr-3 text-secondary"></i>
+            Past Events
+          </h3>
+          <div id="past-events" class="space-y-4">
+            <div class="loading text-center text-gray-500 py-8">Loading past events...</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event Registration & Alumni Login -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+        <!-- Event Registration -->
+        <div class="bg-gray-50 p-8 rounded-xl" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-6 flex items-center">
+            <i data-feather="user-plus" class="mr-3 text-accent"></i>
+            Event Registration
+          </h3>
+          <form id="event-registration-form" class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+              <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+              <input type="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Select Event</label>
+              <select id="event-select" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                <option value="">Choose an event...</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Graduation Year</label>
+              <input type="number" min="1950" max="2030" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+              Register for Event
+            </button>
+          </form>
+        </div>
+
+        <!-- Alumni Login/Register -->
+        <div class="bg-gray-50 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-2xl font-bold mb-6 flex items-center">
+            <i data-feather="log-in" class="mr-3 text-primary"></i>
+            Alumni Portal
+          </h3>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+              <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Password</label>
+              <input type="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <button class="w-full bg-secondary text-white py-3 rounded-lg hover:bg-cyan-600 transition-colors font-medium mb-3">
+              Login
+            </button>
+            <div class="text-center">
+              <a href="#" class="text-primary hover:underline">Forgot Password?</a>
+              <span class="mx-2">|</span>
+              <a href="#" class="text-primary hover:underline">Register as New Alumni</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sponsorship Section -->
+      <div class="bg-gradient-to-r from-primary/10 to-secondary/10 p-8 rounded-xl" data-aos="fade-up">
+        <div class="text-center">
+          <h3 class="text-2xl font-bold mb-4">Become a Sponsor</h3>
+          <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
+            Support our alumni community by sponsoring events and programs. Your contribution helps us create meaningful connections and opportunities.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <button class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+              Become a Sponsor
+            </button>
+            <button class="border-2 border-primary text-primary px-8 py-3 rounded-lg hover:bg-primary hover:text-white transition-colors">
+              Learn More
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alumni Stories Section -->
+  <section id="stories" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Alumni Stories
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Inspiring journeys and success stories from our amazing alumni community.
+        </p>
+      </div>
+
+      <!-- Featured Alumni -->
+      <div class="mb-16">
+        <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Featured Alumni</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg" data-aos="fade-up">
+            <div class="w-24 h-24 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-xl font-bold">SJ</span>
+            </div>
+            <h4 class="text-xl font-bold text-center mb-2">Sarah Johnson</h4>
+            <p class="text-gray-600 text-center mb-4">CEO, Tech Innovations Inc.</p>
+            <p class="text-gray-700 text-sm">"MPU Connect helped me build the network that transformed my career from a fresh graduate to leading a Fortune 500 company."</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+            <div class="w-24 h-24 bg-gradient-to-br from-secondary to-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-xl font-bold">MC</span>
+            </div>
+            <h4 class="text-xl font-bold text-center mb-2">Michael Chen</h4>
+            <p class="text-gray-600 text-center mb-4">Entrepreneur & Investor</p>
+            <p class="text-gray-700 text-sm">"The mentorship I received through this platform was invaluable in launching my startup that now employs over 200 people."</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+            <div class="w-24 h-24 bg-gradient-to-br from-accent to-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span class="text-white text-xl font-bold">AP</span>
+            </div>
+            <h4 class="text-xl font-bold text-center mb-2">Aisha Patel</h4>
+            <p class="text-gray-600 text-center mb-4">Research Scientist</p>
+            <p class="text-gray-700 text-sm">"Through alumni connections, I found research opportunities that led to breakthrough discoveries in renewable energy."</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Submit Your Story -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+        <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-6 flex items-center">
+            <i data-feather="edit-3" class="mr-3 text-primary"></i>
+            Submit Your Story
+          </h3>
+          <form id="story-submission-form" class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+              <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Current Position</label>
+              <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Graduation Year</label>
+              <input type="number" min="1950" max="2030" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Your Story</label>
+              <textarea rows="6" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Share your journey, achievements, and how the alumni network helped you..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+              Submit Story
+            </button>
+          </form>
+        </div>
+
+        <!-- Alumni Stories List -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-2xl font-bold mb-6 flex items-center">
+            <i data-feather="book-open" class="mr-3 text-secondary"></i>
+            Recent Stories
+          </h3>
+          <div id="stories-list" class="space-y-4">
+            <div class="loading text-center text-gray-500 py-8">Loading alumni stories...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Opportunities Section -->
+  <section id="careers" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Career Opportunities
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Explore job opportunities, internships, and career development resources shared by our alumni network.
+        </p>
+      </div>
+
+      <!-- Job Listings -->
+      <div class="mb-16">
+        <h3 class="text-3xl font-bold mb-8" data-aos="fade-up">Latest Job Openings</h3>
+        <div id="job-listings" class="space-y-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="loading text-center text-gray-500 py-8">Loading job opportunities...</div>
+        </div>
+      </div>
+
+      <!-- Career Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <!-- Resume Upload -->
+        <div class="bg-gray-50 p-6 rounded-xl" data-aos="fade-up">
+          <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+            <i data-feather="upload" class="text-primary"></i>
+          </div>
+          <h4 class="text-xl font-bold mb-4">Resume Upload</h4>
+          <p class="text-gray-600 mb-4">Upload your resume to be discovered by alumni recruiters.</p>
+          <input type="file" accept=".pdf,.doc,.docx" class="w-full p-2 border border-gray-300 rounded-lg mb-4">
+          <button class="w-full bg-primary text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+            Upload Resume
+          </button>
+        </div>
+
+        <!-- Job Alerts -->
+        <div class="bg-gray-50 p-6 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-4">
+            <i data-feather="bell" class="text-secondary"></i>
+          </div>
+          <h4 class="text-xl font-bold mb-4">Job Alerts</h4>
+          <p class="text-gray-600 mb-4">Get notified about new opportunities matching your profile.</p>
+          <input type="email" placeholder="Your email" class="w-full p-2 border border-gray-300 rounded-lg mb-4">
+          <button class="w-full bg-secondary text-white py-2 rounded-lg hover:bg-cyan-600 transition-colors">
+            Subscribe to Alerts
+          </button>
+        </div>
+
+        <!-- Training & Workshops -->
+        <div class="bg-gray-50 p-6 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
+            <i data-feather="book" class="text-accent"></i>
+          </div>
+          <h4 class="text-xl font-bold mb-4">Training & Workshops</h4>
+          <p class="text-gray-600 mb-4">Enhance your skills with alumni-led training sessions.</p>
+          <ul class="text-sm text-gray-600 space-y-1 mb-4">
+            <li>• Leadership Development</li>
+            <li>• Technical Skills</li>
+            <li>• Interview Preparation</li>
+          </ul>
+          <button class="w-full bg-accent text-white py-2 rounded-lg hover:bg-orange-600 transition-colors">
+            View Workshops
+          </button>
+        </div>
+      </div>
+
+      <!-- Internship Opportunities -->
+      <div class="bg-gradient-to-r from-secondary/10 to-accent/10 p-8 rounded-xl" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-6 text-center">Internship Opportunities</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-6 rounded-lg">
+            <h4 class="font-bold mb-2">Summer Internship Program</h4>
+            <p class="text-gray-600 text-sm mb-3">Connect with alumni companies offering summer internships for current students.</p>
+            <button class="bg-secondary text-white px-4 py-2 rounded hover:bg-cyan-600 transition-colors text-sm">
+              Learn More
+            </button>
+          </div>
+          <div class="bg-white p-6 rounded-lg">
+            <h4 class="font-bold mb-2">Research Internships</h4>
+            <p class="text-gray-600 text-sm mb-3">Explore research opportunities with alumni in academia and industry.</p>
+            <button class="bg-secondary text-white px-4 py-2 rounded hover:bg-cyan-600 transition-colors text-sm">
+              Apply Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Success Stories
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Hear from students and alumni who have transformed their careers through Saarthi.
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="testimonial-card bg-gray-50 p-8 rounded-xl" data-aos="fade-up">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold">
+              S
+            </div>
+            <div class="ml-4">
+              <h4 class="font-semibold">Sarah Johnson</h4>
+              <p class="text-sm text-gray-600">Computer Science Student</p>
+            </div>
+          </div>
+          <p class="text-gray-700 italic">"Through Saarthi, I connected with an alumni working at Google. Their mentorship helped me land my dream internship!"</p>
+        </div>
+        
+        <div class="testimonial-card bg-gray-50 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white font-bold">
+              M
+            </div>
+            <div class="ml-4">
+              <h4 class="font-semibold">Michael Chen</h4>
+              <p class="text-sm text-gray-600">Software Engineer Alumni</p>
+            </div>
+          </div>
+          <p class="text-gray-700 italic">"Being able to give back to my alma mater by mentoring current students through Saarthi has been incredibly rewarding."</p>
+        </div>
+        
+        <div class="testimonial-card bg-gray-50 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+          <div class="flex items-center mb-4">
+            <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-bold">
+              A
+            </div>
+            <div class="ml-4">
+              <h4 class="font-semibold">Aisha Patel</h4>
+              <p class="text-sm text-gray-600">Business Student</p>
+            </div>
+          </div>
+          <p class="text-gray-700 italic">"The networking events organized through Saarthi opened doors I never knew existed. I'm now working at my dream company!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources Section -->
+  <section id="resources" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Resources & Support
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Access helpful resources, downloads, and frequently asked questions.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- FAQ Section -->
+        <div data-aos="fade-up">
+          <h3 class="text-2xl font-bold mb-8 flex items-center">
+            <i data-feather="help-circle" class="mr-3 text-primary"></i>
+            Frequently Asked Questions
+          </h3>
+          <div class="space-y-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h4 class="font-bold mb-2">How do I join the alumni network?</h4>
+              <p class="text-gray-600 text-sm">Simply register using your graduation details and university email. Our team will verify your alumni status within 24-48 hours.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h4 class="font-bold mb-2">Is there a membership fee?</h4>
+              <p class="text-gray-600 text-sm">Basic membership is completely free. Premium features are available for a small annual fee that helps support our programs.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h4 class="font-bold mb-2">How can I find mentors in my field?</h4>
+              <p class="text-gray-600 text-sm">Use our smart matching system to connect with alumni in your industry. You can filter by company, role, graduation year, and location.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm">
+              <h4 class="font-bold mb-2">Can I post job opportunities?</h4>
+              <p class="text-gray-600 text-sm">Yes! Alumni can post job openings, internships, and volunteer opportunities. All postings are reviewed before publication.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resources & Downloads -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-2xl font-bold mb-8 flex items-center">
+            <i data-feather="download" class="mr-3 text-secondary"></i>
+            Downloads & Resources
+          </h3>
+          <div class="space-y-4">
+            <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-between">
+              <div>
+                <h4 class="font-bold">Alumni Directory (PDF)</h4>
+                <p class="text-gray-600 text-sm">Complete directory of registered alumni</p>
+              </div>
+              <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                <i data-feather="download" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-between">
+              <div>
+                <h4 class="font-bold">Career Guide 2024</h4>
+                <p class="text-gray-600 text-sm">Essential career tips and industry insights</p>
+              </div>
+              <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                <i data-feather="download" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-between">
+              <div>
+                <h4 class="font-bold">Networking Templates</h4>
+                <p class="text-gray-600 text-sm">Email templates for professional networking</p>
+              </div>
+              <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                <i data-feather="download" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm flex items-center justify-between">
+              <div>
+                <h4 class="font-bold">Event Planning Kit</h4>
+                <p class="text-gray-600 text-sm">Resources for organizing alumni events</p>
+              </div>
+              <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                <i data-feather="download" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Blog Section -->
+          <div class="mt-12">
+            <h3 class="text-2xl font-bold mb-6 flex items-center">
+              <i data-feather="edit" class="mr-3 text-accent"></i>
+              Latest Blog Posts
+            </h3>
+            <div id="blog-posts" class="space-y-4">
+              <div class="loading text-center text-gray-500 py-8">Loading blog posts...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section py-20">
+    <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6" data-aos="fade-up">
+        Ready to Transform Your Career?
+      </h2>
+      <p class="text-xl text-gray-600 mb-8" data-aos="fade-up" data-aos-delay="200">
+        Join thousands of students and alumni who are already building meaningful connections through Saarthi.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="400">
+        <button class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium">
+          Join as Student
+        </button>
+        <button class="bg-secondary text-white px-8 py-3 rounded-lg hover:bg-cyan-600 transition-colors text-lg font-medium">
+          Join as Alumni
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4" data-aos="fade-up">
+          Get in Touch
+        </h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+          Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+        </p>
+      </div>
+      
+      <div class="max-w-2xl mx-auto">
+        <form class="bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+              <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+              <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+            </div>
+          </div>
+          <div class="mb-6">
+            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+            <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+          </div>
+          <div class="mb-6">
+            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+            <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="col-span-1 md:col-span-2">
+          <h3 class="text-2xl font-bold mb-4">Saarthi</h3>
+          <p class="text-gray-300 mb-4">
+            Connecting students with alumni to create meaningful relationships that drive career growth and personal development.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-gray-300 hover:text-white transition-colors">
+              <i data-feather="facebook"></i>
+            </a>
+            <a href="#" class="text-gray-300 hover:text-white transition-colors">
+              <i data-feather="twitter"></i>
+            </a>
+            <a href="#" class="text-gray-300 hover:text-white transition-colors">
+              <i data-feather="linkedin"></i>
+            </a>
+            <a href="#" class="text-gray-300 hover:text-white transition-colors">
+              <i data-feather="instagram"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+            <li><a href="#features" class="text-gray-300 hover:text-white transition-colors">Features</a></li>
+            <li><a href="#testimonials" class="text-gray-300 hover:text-white transition-colors">Stories</a></li>
+            <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Support</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Help Center</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Terms of Service</a></li>
+            <li><a href="#" class="text-gray-300 hover:text-white transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+        <p class="text-gray-300">&copy; 2024 Saarthi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

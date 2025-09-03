@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Johnson",
+    "graduationYear": 2010,
+    "currentPosition": "CEO, Tech Innovations Inc.",
+    "industry": "Technology",
+    "story": "After graduating with a Computer Science degree, I started as a junior developer. Through the alumni network, I connected with mentors who guided my transition into leadership roles. Today, I lead a Fortune 500 company with over 5,000 employees.",
+    "image": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
+    "featured": true,
+    "achievements": ["Fortune 500 CEO", "Tech Innovation Award 2023", "Alumni of the Year 2022"]
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "graduationYear": 2015,
+    "currentPosition": "Founder & CEO, GreenTech Solutions",
+    "industry": "Clean Energy",
+    "story": "The entrepreneurship program and alumni mentorship were crucial in launching my renewable energy startup. We've now raised $50M in funding and our technology is being used in 15 countries.",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "featured": true,
+    "achievements": ["$50M Series B Funding", "Clean Energy Pioneer Award", "Forbes 30 Under 30"]
+  },
+  {
+    "id": 3,
+    "name": "Dr. Aisha Patel",
+    "graduationYear": 2012,
+    "currentPosition": "Lead Research Scientist, NASA",
+    "industry": "Aerospace",
+    "story": "My research in renewable energy led to breakthrough discoveries that caught NASA's attention. The alumni network connected me with researchers who helped shape my career path in space technology.",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face",
+    "featured": true,
+    "achievements": ["NASA Excellence Award", "Published 50+ Research Papers", "Mars Mission Contributor"]
+  },
+  {
+    "id": 4,
+    "name": "James Rodriguez",
+    "graduationYear": 2008,
+    "currentPosition": "Managing Director, Goldman Sachs",
+    "industry": "Finance",
+    "story": "Starting in investment banking seemed daunting, but alumni connections opened doors to internships and mentorship opportunities that accelerated my career growth.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "featured": false,
+    "achievements": ["Top Performer 5 Years Running", "Financial Innovation Award", "Alumni Mentor of the Year"]
+  },
+  {
+    "id": 5,
+    "name": "Lisa Wang",
+    "graduationYear": 2018,
+    "currentPosition": "Creative Director, Pixar Animation Studios",
+    "industry": "Entertainment",
+    "story": "The creative arts program and alumni network in entertainment helped me land my dream job at Pixar. I've worked on three major animated films that have won Academy Awards.",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "featured": false,
+    "achievements": ["Academy Award Winner", "Annie Award Recipient", "Rising Star in Animation"]
+  }
+]

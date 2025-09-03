@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPU Alumni Network - Connect, Grow, Succeed</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#0ea5e9',
+                        accent: '#f97316',
+                        dark: '#0f172a',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+    
+    <!-- Navigation Bar with Dropdown Menus -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="homepage.html" class="text-2xl font-bold text-primary">
+                        MPU Alumni Network
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation with Dropdowns -->
+                <div class="hidden md:flex items-center space-x-8">
+                    
+                    <!-- About Us Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">
+                            About Us
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="about.html#mission" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mission & Vision</a>
+                                <a href="about.html#team" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Team</a>
+                                <a href="about.html#gallery" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Gallery</a>
+                                <a href="about.html#news" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">News</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Programs & Events Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">
+                            Programs & Events
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="events.html#calendar" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Event Calendar</a>
+                                <a href="events.html#registration" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Event Registration</a>
+                                <a href="events.html#sponsorship" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Sponsorship</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Alumni Stories Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">
+                            Alumni Stories
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="stories.html#featured" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Featured Alumni</a>
+                                <a href="stories.html#submit" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Submit Story</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Career Opportunities Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">
+                            Career Opportunities
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="career.html#jobs" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Jobs</a>
+                                <a href="career.html#internships" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Internships</a>
+                                <a href="career.html#training" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Training</a>
+                                <a href="career.html#resume" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Resume Upload</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Alumni Portal Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">
+                            Alumni Portal
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="portal.html#login" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Login</a>
+                                <a href="portal.html#register" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Register</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA Button -->
+                    <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                        Join Network
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-primary">About Us</a>
+                <a href="events.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Programs & Events</a>
+                <a href="stories.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Alumni Stories</a>
+                <a href="career.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Career Opportunities</a>
+                <a href="portal.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Alumni Portal</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Banner Section -->
+    <section class="pt-16 bg-gradient-to-br from-primary/10 to-secondary/10 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Hero Content -->
+                <div>
+                    <h1 class="text-4xl md:text-6xl font-bold text-dark mb-6">
+                        Connect with 
+                        <span class="text-primary">Alumni</span>
+                        <br>
+                        <span class="text-secondary">Grow Together</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Join our thriving community of over 10,000 alumni worldwide. 
+                        Network, mentor, and unlock new opportunities in your career journey.
+                    </p>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium">
+                            <i class="fas fa-user-plus mr-2"></i>
+                            Join Network
+                        </button>
+                        <button class="border-2 border-primary text-primary px-8 py-4 rounded-lg hover:bg-primary hover:text-white transition-colors text-lg font-medium">
+                            <i class="fas fa-play mr-2"></i>
+                            Watch Video
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Hero Image Placeholder -->
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-primary/20 to-secondary/20 rounded-2xl p-8 h-96 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-users text-6xl text-primary mb-4"></i>
+                            <p class="text-gray-600">Alumni Network Illustration</p>
+                            <p class="text-sm text-gray-500">Professional hero image placeholder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Highlights Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">
+                    Stay Connected & Informed
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Discover what's happening in our alumni community
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Upcoming Events Preview -->
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-calendar-alt text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark">Upcoming Events</h3>
+                    </div>
+                    
+                    <!-- Dynamic Events Preview -->
+                    <div id="events-preview" class="space-y-4">
+                        <div class="animate-pulse">
+                            <div class="h-4 bg-gray-300 rounded mb-2"></div>
+                            <div class="h-3 bg-gray-200 rounded mb-4"></div>
+                        </div>
+                    </div>
+                    
+                    <a href="events.html" class="inline-flex items-center text-primary hover:text-blue-700 font-medium mt-4">
+                        View All Events
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Featured Alumni Preview -->
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-secondary/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-star text-secondary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark">Featured Alumni</h3>
+                    </div>
+                    
+                    <!-- Dynamic Alumni Preview -->
+                    <div id="alumni-preview" class="space-y-4">
+                        <div class="animate-pulse">
+                            <div class="h-4 bg-gray-300 rounded mb-2"></div>
+                            <div class="h-3 bg-gray-200 rounded mb-4"></div>
+                        </div>
+                    </div>
+                    
+                    <a href="stories.html" class="inline-flex items-center text-secondary hover:text-cyan-700 font-medium mt-4">
+                        Read All Stories
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Latest News Preview -->
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-accent/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-newspaper text-accent text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark">Latest News</h3>
+                    </div>
+                    
+                    <!-- Dynamic News Preview -->
+                    <div id="news-preview" class="space-y-4">
+                        <div class="animate-pulse">
+                            <div class="h-4 bg-gray-300 rounded mb-2"></div>
+                            <div class="h-3 bg-gray-200 rounded mb-4"></div>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html#news" class="inline-flex items-center text-accent hover:text-orange-700 font-medium mt-4">
+                        Read All News
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+                <div>
+                    <div class="text-4xl font-bold mb-2">10K+</div>
+                    <div class="text-lg opacity-90">Alumni Members</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">500+</div>
+                    <div class="text-lg opacity-90">Companies</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">50+</div>
+                    <div class="text-lg opacity-90">Countries</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">95%</div>
+                    <div class="text-lg opacity-90">Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">MPU Alumni Network</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Connecting alumni worldwide to foster professional growth, 
+                        mentorship, and lifelong relationships that drive success.
+                    </p>
+                    
+                    <!-- Social Media Links -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="events.html" class="text-gray-300 hover:text-white transition-colors">Events</a></li>
+                        <li><a href="stories.html" class="text-gray-300 hover:text-white transition-colors">Alumni Stories</a></li>
+                        <li><a href="career.html" class="text-gray-300 hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-3 text-gray-300">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>alumni@mpu.edu</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3"></i>
+                            <span>123 University Ave<br>City, State 12345</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    &copy; 2024 MPU Alumni Network. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

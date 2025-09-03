@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Tech Innovation Summit 2024",
+    "date": "2024-12-20",
+    "time": "09:00 AM - 05:00 PM",
+    "location": "Virtual Event",
+    "description": "Join leading tech alumni for discussions on AI, blockchain, and emerging technologies.",
+    "category": "Professional Development",
+    "registrationOpen": true,
+    "maxAttendees": 500,
+    "currentAttendees": 287
+  },
+  {
+    "id": 2,
+    "name": "Alumni Networking Mixer",
+    "date": "2025-01-15",
+    "time": "06:00 PM - 09:00 PM",
+    "location": "Downtown Convention Center",
+    "description": "Casual networking event for alumni in the metropolitan area.",
+    "category": "Networking",
+    "registrationOpen": true,
+    "maxAttendees": 200,
+    "currentAttendees": 156
+  },
+  {
+    "id": 3,
+    "name": "Career Development Workshop",
+    "date": "2025-02-10",
+    "time": "02:00 PM - 04:00 PM",
+    "location": "Virtual Event",
+    "description": "Learn essential skills for career advancement from industry experts.",
+    "category": "Workshop",
+    "registrationOpen": true,
+    "maxAttendees": 100,
+    "currentAttendees": 43
+  },
+  {
+    "id": 4,
+    "name": "Alumni Golf Tournament",
+    "date": "2024-09-15",
+    "time": "08:00 AM - 04:00 PM",
+    "location": "Riverside Golf Club",
+    "description": "Annual golf tournament with prizes and networking opportunities.",
+    "category": "Recreation",
+    "registrationOpen": false,
+    "maxAttendees": 80,
+    "currentAttendees": 80
+  },
+  {
+    "id": 5,
+    "name": "Homecoming Weekend 2024",
+    "date": "2024-10-05",
+    "time": "All Day",
+    "location": "University Campus",
+    "description": "Three-day celebration with campus tours, alumni awards, and reunion dinners.",
+    "category": "Reunion",
+    "registrationOpen": false,
+    "maxAttendees": 1000,
+    "currentAttendees": 950
+  }
+]

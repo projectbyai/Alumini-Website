@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Opportunities - MPU Alumni Network</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#0ea5e9',
+                        accent: '#f97316',
+                        dark: '#0f172a',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+    
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary">
+                        MPU Alumni Network
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="about.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">About Us</a>
+                    <a href="events.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Programs & Events</a>
+                    <a href="stories.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Alumni Stories</a>
+                    
+                    <!-- Career Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-primary px-3 py-2 text-sm font-medium">
+                            Career Opportunities
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="#jobs" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Job Listings</a>
+                                <a href="#internships" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Internships</a>
+                                <a href="#resources" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Career Resources</a>
+                                <a href="#alerts" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Job Alerts</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="portal.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Alumni Portal</a>
+                    
+                    <!-- CTA Button -->
+                    <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                        Join Network
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-r from-primary/10 to-secondary/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-dark mb-4">Career Opportunities</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Discover exciting career opportunities and advance your professional journey with our alumni network.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Job Search Filters -->
+    <section class="py-12 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-50 p-6 rounded-xl">
+                <h3 class="text-lg font-semibold mb-4">Find Your Next Opportunity</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Job Title</label>
+                        <input type="text" placeholder="e.g. Software Engineer" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Location</label>
+                        <input type="text" placeholder="e.g. New York, NY" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Industry</label>
+                        <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            <option value="">All Industries</option>
+                            <option value="technology">Technology</option>
+                            <option value="finance">Finance</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="consulting">Consulting</option>
+                        </select>
+                    </div>
+                    <div class="flex items-end">
+                        <button class="w-full bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                            Search Jobs
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Job Listings Section -->
+    <section id="jobs" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Latest Job Opportunities</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Exclusive job postings from alumni-owned companies and partner organizations
+                </p>
+            </div>
+            
+            <!-- Dynamic Job Listings Content -->
+            <div id="job-listings" class="space-y-6">
+                <!-- Loading placeholder -->
+                <div class="text-center py-8">
+                    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
+                    <p class="text-gray-600">Loading job opportunities...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Internships Section -->
+    <section id="internships" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Internship Programs</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Gain valuable experience through internships with our alumni network
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Internship Program 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-laptop-code text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Tech Internships</h3>
+                            <p class="text-gray-600">Summer 2024</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">Software development, data science, and cybersecurity internships at leading tech companies.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-primary font-semibold">15+ Positions</span>
+                        <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors text-sm">
+                            Apply Now
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Internship Program 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-secondary/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-chart-bar text-secondary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Finance Internships</h3>
+                            <p class="text-gray-600">Fall 2024</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">Investment banking, financial analysis, and consulting roles at top financial institutions.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-secondary font-semibold">8+ Positions</span>
+                        <button class="bg-secondary text-white px-4 py-2 rounded-lg hover:bg-sky-600 transition-colors text-sm">
+                            Apply Now
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Internship Program 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-accent/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-heartbeat text-accent text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Healthcare Internships</h3>
+                            <p class="text-gray-600">Spring 2024</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">Medical research, healthcare administration, and biotech opportunities.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-accent font-semibold">12+ Positions</span>
+                        <button class="bg-accent text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors text-sm">
+                            Apply Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Career Resources Section -->
+    <section id="resources" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Career Resources</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Tools and resources to help you succeed in your career journey
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Resume Builder -->
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <div class="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-file-alt text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Resume Builder</h3>
+                    <p class="text-gray-600 mb-4">Create professional resumes with our templates</p>
+                    <button class="text-primary font-semibold hover:underline">Get Started</button>
+                </div>
+                
+                <!-- Interview Prep -->
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-microphone text-secondary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Interview Prep</h3>
+                    <p class="text-gray-600 mb-4">Practice with mock interviews and tips</p>
+                    <button class="text-secondary font-semibold hover:underline">Start Practicing</button>
+                </div>
+                
+                <!-- Salary Guide -->
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <div class="bg-accent/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-dollar-sign text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Salary Guide</h3>
+                    <p class="text-gray-600 mb-4">Research salary ranges by role and location</p>
+                    <button class="text-accent font-semibold hover:underline">View Guide</button>
+                </div>
+                
+                <!-- Mentorship -->
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <div class="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Mentorship</h3>
+                    <p class="text-gray-600 mb-4">Connect with experienced alumni mentors</p>
+                    <button class="text-primary font-semibold hover:underline">Find Mentor</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Resume Upload Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Upload Your Resume</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Make yourself visible to recruiters and alumni employers
+                </p>
+            </div>
+            
+            <!-- Resume Upload Form -->
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <form id="resume-upload-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Current Position</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Years of Experience</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="">Select...</option>
+                                <option value="0-1">0-1 years</option>
+                                <option value="2-5">2-5 years</option>
+                                <option value="6-10">6-10 years</option>
+                                <option value="10+">10+ years</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- File Upload -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Upload Resume *</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <i class="fas fa-cloud-upload-alt text-4xl text-gray-400 mb-4"></i>
+                            <p class="text-gray-600 mb-2">Drag and drop your resume here, or click to browse</p>
+                            <p class="text-sm text-gray-500">Supported formats: PDF, DOC, DOCX (Max 5MB)</p>
+                            <input type="file" accept=".pdf,.doc,.docx" class="hidden" id="resume-file">
+                            <button type="button" onclick="document.getElementById('resume-file').click()" class="mt-4 bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                                Choose File
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Privacy Settings -->
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="visible-to-recruiters" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                            <label for="visible-to-recruiters" class="ml-2 text-sm text-gray-700">
+                                Make my profile visible to recruiters
+                            </label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="checkbox" id="job-alerts" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                            <label for="job-alerts" class="ml-2 text-sm text-gray-700">
+                                Send me job alerts matching my profile
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                            Upload Resume
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Job Alerts Section -->
+    <section id="alerts" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Job Alert Preferences</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Get notified about new opportunities that match your interests
+                </p>
+            </div>
+            
+            <!-- Job Alerts Form -->
+            <div class="bg-gray-50 p-8 rounded-xl">
+                <form id="job-alerts-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Alert Frequency</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="daily">Daily</option>
+                                <option value="weekly">Weekly</option>
+                                <option value="monthly">Monthly</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Job Preferences -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Job Keywords</label>
+                        <input type="text" placeholder="e.g. software engineer, data scientist, product manager" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Industries</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Technology</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Finance</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Healthcare</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Consulting</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Job Types</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Full-time</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Part-time</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Contract</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="h-4 w-4 text-primary focus:ring-primary border-gray-300 rounded">
+                                    <span class="ml-2 text-sm text-gray-700">Remote</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                            Set Up Job Alerts
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">MPU Alumni Network</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Connecting alumni worldwide to foster professional growth, 
+                        mentorship, and lifelong relationships that drive success.
+                    </p>
+                    
+                    <!-- Social Media Links -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="events.html" class="text-gray-300 hover:text-white transition-colors">Events</a></li>
+                        <li><a href="stories.html" class="text-gray-300 hover:text-white transition-colors">Alumni Stories</a></li>
+                        <li><a href="career.html" class="text-gray-300 hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-3 text-gray-300">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>alumni@mpu.edu</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3"></i>
+                            <span>123 University Ave<br>City, State 12345</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    &copy; 2024 MPU Alumni Network. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

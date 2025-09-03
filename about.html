@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - MPU Alumni Network</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#0ea5e9',
+                        accent: '#f97316',
+                        dark: '#0f172a',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+    
+    <!-- Navigation Bar (Same as homepage) -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary">
+                        MPU Alumni Network
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation with Dropdowns -->
+                <div class="hidden md:flex items-center space-x-8">
+                    
+                    <!-- About Us Dropdown -->
+                    <div class="relative group">
+                        <button class="flex items-center text-primary px-3 py-2 text-sm font-medium">
+                            About Us
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <div class="py-1">
+                                <a href="#mission" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Mission & Vision</a>
+                                <a href="#team" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Team</a>
+                                <a href="#gallery" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Gallery</a>
+                                <a href="#news" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">News</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Other Navigation Items -->
+                    <a href="events.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Programs & Events</a>
+                    <a href="stories.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Alumni Stories</a>
+                    <a href="career.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Career Opportunities</a>
+                    <a href="portal.html" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium">Alumni Portal</a>
+                    
+                    <!-- CTA Button -->
+                    <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium">
+                        Join Network
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="pt-24 pb-12 bg-gradient-to-r from-primary/10 to-secondary/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-dark mb-4">About Us</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Learn about our mission, meet our team, and discover what drives our alumni community forward.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Mission & Vision Section -->
+    <section id="mission" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Our Mission & Vision</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Driving our community forward with purpose and vision
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Mission -->
+                <div class="bg-primary/5 p-8 rounded-xl">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-primary/10 p-4 rounded-lg mr-4">
+                            <i class="fas fa-bullseye text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark">Our Mission</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        To foster lifelong connections among alumni, creating a vibrant community that supports 
+                        professional growth, personal development, and meaningful contributions to society. We 
+                        strive to bridge the gap between education and career success through mentorship, 
+                        networking, and continuous learning opportunities.
+                    </p>
+                </div>
+                
+                <!-- Vision -->
+                <div class="bg-secondary/5 p-8 rounded-xl">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-secondary/10 p-4 rounded-lg mr-4">
+                            <i class="fas fa-eye text-secondary text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark">Our Vision</h3>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        To be the premier global network of empowered alumni who drive innovation, leadership, 
+                        and positive change in their communities and industries worldwide. We envision a future 
+                        where every alumnus has access to the resources, connections, and opportunities needed 
+                        to achieve their full potential.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Meet Our Team</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Dedicated professionals working to strengthen our alumni community
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="w-32 h-32 bg-gradient-to-br from-primary to-secondary rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl font-bold">JD</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">John Doe</h4>
+                    <p class="text-primary font-medium mb-2">President</p>
+                    <p class="text-gray-600 text-sm">Leading strategic initiatives and fostering alumni relationships worldwide.</p>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="w-32 h-32 bg-gradient-to-br from-secondary to-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl font-bold">JS</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Jane Smith</h4>
+                    <p class="text-secondary font-medium mb-2">Vice President</p>
+                    <p class="text-gray-600 text-sm">Overseeing programs, events, and community engagement initiatives.</p>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="w-32 h-32 bg-gradient-to-br from-accent to-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl font-bold">AJ</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Alex Johnson</h4>
+                    <p class="text-accent font-medium mb-2">Secretary</p>
+                    <p class="text-gray-600 text-sm">Managing communications and maintaining member relations.</p>
+                </div>
+                
+                <!-- Team Member 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="w-32 h-32 bg-gradient-to-br from-primary to-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-white text-2xl font-bold">MR</span>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">Maria Rodriguez</h4>
+                    <p class="text-primary font-medium mb-2">Treasurer</p>
+                    <p class="text-gray-600 text-sm">Financial oversight and resource management for all programs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Gallery</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Moments and memories from our alumni community events
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Gallery Item 1 -->
+                <div class="aspect-square bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-image text-4xl text-primary mb-2"></i>
+                        <p class="text-sm text-gray-600">Event Photo</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="aspect-square bg-gradient-to-br from-secondary/20 to-accent/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-users text-4xl text-secondary mb-2"></i>
+                        <p class="text-sm text-gray-600">Alumni Meet</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="aspect-square bg-gradient-to-br from-accent/20 to-primary/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-graduation-cap text-4xl text-accent mb-2"></i>
+                        <p class="text-sm text-gray-600">Graduation</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="aspect-square bg-gradient-to-br from-primary/20 to-accent/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-award text-4xl text-primary mb-2"></i>
+                        <p class="text-sm text-gray-600">Awards</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="aspect-square bg-gradient-to-br from-secondary/20 to-primary/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-handshake text-4xl text-secondary mb-2"></i>
+                        <p class="text-sm text-gray-600">Networking</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 6 -->
+                <div class="aspect-square bg-gradient-to-br from-accent/20 to-secondary/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-microphone text-4xl text-accent mb-2"></i>
+                        <p class="text-sm text-gray-600">Speakers</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 7 -->
+                <div class="aspect-square bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-building text-4xl text-primary mb-2"></i>
+                        <p class="text-sm text-gray-600">Campus</p>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 8 -->
+                <div class="aspect-square bg-gradient-to-br from-secondary/20 to-accent/20 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-trophy text-4xl text-secondary mb-2"></i>
+                        <p class="text-sm text-gray-600">Achievements</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- News Section -->
+    <section id="news" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Latest News & Announcements</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Stay updated with the latest happenings in our alumni community
+                </p>
+            </div>
+            
+            <!-- Dynamic News Content -->
+            <div id="news-list" class="space-y-6">
+                <!-- Loading placeholder -->
+                <div class="text-center py-8">
+                    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
+                    <p class="text-gray-600">Loading latest news...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer (Same as homepage) -->
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">MPU Alumni Network</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Connecting alumni worldwide to foster professional growth, 
+                        mentorship, and lifelong relationships that drive success.
+                    </p>
+                    
+                    <!-- Social Media Links -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="events.html" class="text-gray-300 hover:text-white transition-colors">Events</a></li>
+                        <li><a href="stories.html" class="text-gray-300 hover:text-white transition-colors">Alumni Stories</a></li>
+                        <li><a href="career.html" class="text-gray-300 hover:text-white transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-3 text-gray-300">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>alumni@mpu.edu</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone mr-3"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-3"></i>
+                            <span>123 University Ave<br>City, State 12345</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    &copy; 2024 MPU Alumni Network. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

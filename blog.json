@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Alumni Networking in the Digital Age",
+    "author": "Dr. Sarah Johnson",
+    "date": "2024-11-20",
+    "excerpt": "Exploring how technology is transforming the way alumni connect, share opportunities, and support each other's career growth.",
+    "content": "The landscape of alumni networking has evolved dramatically with digital platforms enabling global connections...",
+    "category": "Technology",
+    "readTime": "5 min read",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Building Sustainable Careers: Lessons from Clean Energy Alumni",
+    "author": "Michael Chen",
+    "date": "2024-11-15",
+    "excerpt": "Insights from alumni working in renewable energy and sustainability sectors on building meaningful careers.",
+    "content": "The transition to clean energy presents unprecedented opportunities for career growth...",
+    "category": "Career",
+    "readTime": "7 min read",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "From Campus to Cosmos: A Journey in Space Research",
+    "author": "Dr. Aisha Patel",
+    "date": "2024-11-10",
+    "excerpt": "How university research opportunities led to breakthrough discoveries in space exploration.",
+    "content": "My journey from undergraduate research to NASA began with a simple curiosity about renewable energy...",
+    "category": "Research",
+    "readTime": "6 min read",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Mentorship That Matters: Creating Lasting Impact",
+    "author": "Alumni Network Team",
+    "date": "2024-11-05",
+    "excerpt": "Best practices for effective mentorship relationships between alumni and current students.",
+    "content": "Effective mentorship goes beyond career advice to include personal development and life guidance...",
+    "category": "Mentorship",
+    "readTime": "4 min read",
+    "featured": false
+  }
+]
